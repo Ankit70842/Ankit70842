@@ -1,64 +1,31 @@
 <div align="center">
 
-# Ankit
+# Ankit Chaurasia
 
-**Computer Science student · Software & Automation**
+**I build software projects across geospatial interfaces, desktop tools, and local media workflows.**
 
-B.Tech at **Symbiosis Institute of Technology, Pune** · Class of **2028**
-
-Building practical software, interactive applications and intelligent automation tools.
+[GitHub](https://github.com/Ankit70842) · [Repositories](https://github.com/Ankit70842?tab=repositories)
 
 </div>
 
----
-
 ## Featured projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<strong><a href="https://github.com/Ankit70842/ATLAS">ATLAS</a></strong>
-<p>Interactive 3D globe for aircraft tracking, satellite orbits and geospatial exploration.</p>
-<sub>React · TypeScript · CesiumJS · FastAPI</sub>
-</td>
-<td width="50%" valign="top">
-<strong><a href="https://github.com/Ankit70842/Pocket-Gremlin">Pocket Gremlin</a></strong>
-<p>Cute, animated Windows desktop companion with autonomous behaviors and Chill Mode.</p>
-<sub>Godot · GDScript · <a href="https://github.com/Ankit70842/Pocket-Gremlin/releases/tag/v0.3.0">Windows release</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<strong><a href="https://github.com/Ankit70842/touchline-public">Touchline</a></strong>
-<p>Football analytics and valuation demo using fictional player data.</p>
-<sub>Python · FastAPI · pandas</sub>
-</td>
-<td width="50%" valign="top">
-<strong><a href="https://github.com/Ankit70842/smart-download-manager">Smart Downloads Manager</a></strong>
-<p>Smart Windows download organizer with automatic sorting, previews, and undo.</p>
-<sub>Python · SQLite · JavaScript</sub>
-</td>
-</tr>
-</table>
+| Project | What it demonstrates |
+| --- | --- |
+| [ATLAS](https://github.com/Ankit70842/ATLAS) | A source-aware geospatial workspace with a Cesium globe, regional aircraft tracking, satellite predictions, and a local research library. |
+| [Smart Downloads Manager](https://github.com/Ankit70842/smart-download-manager) | An offline-first Windows file organizer with explainable rules, a review-before-move flow, an operation journal, and cautious undo. |
+| [Pocket Gremlin](https://github.com/Ankit70842/Pocket-Gremlin) | Dewkin, an illustrated offline desktop companion built with Godot; portable Windows release available. |
+| [CipherStudio](https://github.com/Ankit70842/CipherStudio) | A source-only Python and Blender workspace for character animation and educational explainer experiments. |
+| [Touchline Demo](https://github.com/Ankit70842/touchline-public) | A local football valuation UX demo using fictional data and illustrative rules, not a real-player predictor. |
+| [CampusConnect](https://github.com/Ankit70842/Campus-Connect) | A small client-side campus noticeboard prototype with mock posts and UI-only authentication forms. |
 
-## Tech stack
+## Technologies used across these projects
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | Python · TypeScript · JavaScript · GDScript |
-| **Frameworks & visualization** | React · FastAPI · CesiumJS |
-| **Databases** | SQLite |
-| **Tools** | Godot · Git · Vite |
+- **Languages:** Python, TypeScript, JavaScript, GDScript
+- **Frameworks and media:** React, FastAPI, CesiumJS, Remotion, Godot, Blender
+- **Data and storage:** SQLite, pandas, NumPy, scikit-learn
+- **Development:** Git, Vite, pytest, Vitest, Node.js
 
-## Project highlights
+## Engineering themes
 
-- **ATLAS:** Credential-free demo mode, regional aircraft tracking and satellite predictions.
-- **Pocket Gremlin v0.3.0:** Portable Windows release available.
-
-## GitHub activity
-
-[View my contributions and recent activity](https://github.com/Ankit70842#user-activity-overview) · [Browse my repositories](https://github.com/Ankit70842?tab=repositories)
-
-## Connect
-
-[GitHub · @Ankit70842](https://github.com/Ankit70842)
+I focus on local-first workflows, explainable behavior, clear separation between synthetic and real data, and explicit review before consequential file or publishing actions. Project READMEs document their own setup, supported boundaries, and current limitations.
